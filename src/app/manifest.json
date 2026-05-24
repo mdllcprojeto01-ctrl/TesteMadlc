@@ -1,0 +1,25 @@
+
+{
+  "name": "NeoOS Professional Tablet",
+  "short_name": "NeoOS",
+  "description": "Sistema operacional profissional para gestão de calibração e despesas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F1F4F9",
+  "theme_color": "#007AFF",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/neoos/192/192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://picsum.photos/seed/neoos/512/512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
